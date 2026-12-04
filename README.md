@@ -18,8 +18,8 @@ These rules are enforced by the [tests](tests/test_inventory.py): the script may
 Python 3.8 or later, Linux or macOS. No dependency. Use a local copy of the code, not your production checkout.
 
 ```sh
-curl -LO https://github.com/licensa/inventory/releases/latest/download/inventory.py
-curl -LO https://github.com/licensa/inventory/releases/latest/download/SHA256SUMS
+curl -LO https://github.com/licensa-co/inventory/releases/latest/download/inventory.py
+curl -LO https://github.com/licensa-co/inventory/releases/latest/download/SHA256SUMS
 shasum -a 256 -c SHA256SUMS
 python3 -I -S inventory.py /absolute/path/to/local/copy > licensa-inventory.json
 ```
@@ -29,7 +29,7 @@ python3 -I -S inventory.py /absolute/path/to/local/copy > licensa-inventory.json
 To check that the release file was built by this repository's CI and not modified since:
 
 ```sh
-gh attestation verify inventory.py --repo licensa/inventory
+gh attestation verify inventory.py --repo licensa-co/inventory
 ```
 
 ## What you get

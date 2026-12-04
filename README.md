@@ -15,7 +15,7 @@ These rules are enforced by the [tests](tests/test_inventory.py): the script may
 
 ## Run it
 
-Python 3.8 or later, Linux or macOS. No dependency. Use a local copy of the code, not your production checkout.
+Python 3.8 or later, Linux or macOS (CI tests 3.10 to 3.13). No dependency. Use a local copy of the code, not your production checkout.
 
 ```sh
 curl -LO https://github.com/licensa-co/inventory/releases/latest/download/inventory.py
